@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обсуждения и Знакомства | Туристы по обмену</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body class="community-page">
+
+    <!-- Navbar -->
+    <nav class="navbar solid-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ТУРБАС <span>ОБМЕН</span></a>
+            <div class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="index.html#promotions">Актуальные акции</a>
+                <a href="community.html" class="active">Поиск попутчиков <span class="badge-hot">Хит</span></a>
+            </div>
+            <div class="user-menu">
+                <button class="btn btn-primary btn-sm" onclick="document.getElementById('postModal').style.display='flex'">+ Создать пост</button>
+                <img src="https://ui-avatars.com/api/?name=Alex&background=F59E0B&color=fff" alt="User Avatar" class="avatar-sm">
+            </div>
+        </div>
+    </nav>
+
+    <main class="community-container">
+        <!-- Sidebar Filters -->
+        <aside class="community-sidebar">
+            <div class="filter-card">
+                <h3>Фильтры поиска</h3>
+                
+                <div class="filter-group">
+                    <label>Откуда вы?</label>
+                    <div class="search-input">
+                        <ion-icon name="location-outline"></ion-icon>
+                        <input type="text" placeholder="Например, Казань">
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Куда хотите поехать?</label>
+                    <div class="search-input">
+                        <ion-icon name="map-outline"></ion-icon>
+                        <input type="text" placeholder="Например, Алтай">
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Даты поездки</label>
+                    <input type="month" class="date-input">
+                </div>
+
+                <button class="btn btn-secondary full-width">Применить фильтры</button>
+            </div>
+            
+            <div class="info-card">
+                <ion-icon name="information-circle-outline"></ion-icon>
+                <p>Объединяйтесь с туристами из других регионов, чтобы получить скидки от партнеров ТУРБАС.</p>
+            </div>
+        </aside>
+
+        <!-- Feed -->
+        <section class="community-feed">
+            <div class="feed-header">
+                <h2>Обсуждения и Знакомства</h2>
+                <div class="sort-options">
+                    Сначала: 
+                    <select>
+                        <option>Новые</option>
+                        <option>Популярные</option>
+                        <option>Горящие</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Post 1 -->
+            <div class="post-card fade-in">
+                <div class="post-header">
+                    <div class="post-author">
+                        <img src="https://ui-avatars.com/api/?name=Anna+M&background=0EA5E9&color=fff" alt="Anna" class="avatar-md">
+                        <div>
+                            <h4>Анна Михайлова</h4>
+                            <span class="author-meta">📍 Казань • 2 часа назад</span>
+                        </div>
+                    </div>
+                    <span class="tag tag-seeking">Ищу компанию</span>
+                </div>
+                <div class="post-content">
+                    <p>Привет всем! Очень хочу поехать в Шерегеш в начале следующего сезона (ноябрь). Ищу ребят из Москвы или Питера, чтобы вместе арендовать большой коттедж и получить скидку по акции "Туристы по обмену". Я катаю на борде, уровень средний. Пишите, создадим чатик!</p>
+                </div>
+                <div class="post-route">
+                    <div class="route-item">Казань</div>
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                    <div class="route-item">Шерегеш</div>
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn"><ion-icon name="heart-outline"></ion-icon> 12</button>
+                    <button class="action-btn"><ion-icon name="chatbubble-outline"></ion-icon> 4 Ответа</button>
+                    <button class="btn btn-primary btn-sm ml-auto">Написать Анне</button>
+                </div>
+                
+                <!-- Comments -->
+                <div class="comments-section">
+                    <div class="comment">
+                        <img src="https://ui-avatars.com/api/?name=Igor+S&background=10B981&color=fff" alt="Igor" class="avatar-sm">
+                        <div class="comment-bubble">
+                            <strong>Игорь С. (Москва)</strong>
+                            <p>О, супер идея! Я как раз из Москвы, нас двое парней на лыжах. Давай спишемся?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 2 -->
+            <div class="post-card fade-in delay-1">
+                <div class="post-header">
+                    <div class="post-author">
+                        <img src="https://ui-avatars.com/api/?name=Max+R&background=8B5CF6&color=fff" alt="Max" class="avatar-md">
+                        <div>
+                            <h4>Максим Руднев</h4>
+                            <span class="author-meta">📍 Екатеринбург • 5 часов назад</span>
+                        </div>
+                    </div>
+                    <span class="tag tag-offer">Предлагаю место</span>
+                </div>
+                <div class="post-content">
+                    <p>Ребята, выиграл в розыгрыше от ТУРБАС два места на сплав по Мане в июле! По правилам нужно взять кого-то из другого региона. Кто легкий на подъем? Все расходы на сам тур уже покрыты, с вас только билеты до Красноярска. Отпишитесь в комменты, выберу рандомом!</p>
+                </div>
+                <div class="post-route">
+                    <div class="route-item">Екатеринбург</div>
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                    <div class="route-item">Красноярск (р. Мана)</div>
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn"><ion-icon name="heart-outline"></ion-icon> 45</button>
+                    <button class="action-btn"><ion-icon name="chatbubble-outline"></ion-icon> 18 Ответов</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Modal for New Post -->
+    <div id="postModal" class="modal-overlay" style="display:none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Новое объявление</h3>
+                <button class="close-btn" onclick="document.getElementById('postModal').style.display='none'"><ion-icon name="close-outline"></ion-icon></button>
+            </div>
+            <div class="modal-body">
+                <textarea placeholder="Опишите, куда вы хотите поехать и кого ищете..." rows="4"></textarea>
+                <div class="route-inputs">
+                    <input type="text" placeholder="Ваш город">
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                    <input type="text" placeholder="Куда едем">
+                </div>
+                <button class="btn btn-primary full-width" onclick="document.getElementById('postModal').style.display='none'">Опубликовать</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

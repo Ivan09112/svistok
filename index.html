@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туристы по обмену | Открой Россию вместе с ТУРБАС</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Ionicons for modern icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ТУРБАС <span>ОБМЕН</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Главная</a>
+                <a href="#promotions">Актуальные акции</a>
+                <a href="community.html">Поиск попутчиков <span class="badge-hot">Хит</span></a>
+            </div>
+            <button class="btn btn-primary">Войти</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="background-image: url('hero_bg.png');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <span class="hero-tag">Федеральный проект</span>
+            <h1>Открой Россию с <span>новыми друзьями</span></h1>
+            <p>Участвуй в розыгрышах туров и находи попутчиков из других городов. Твое следующее большое приключение начинается здесь.</p>
+            <div class="hero-buttons">
+                <a href="#promotions" class="btn btn-primary btn-large">Участвовать в акции</a>
+                <a href="community.html" class="btn btn-glass btn-large">Найти попутчика</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>Как работает обмен?</h2>
+                <p>Три простых шага к незабываемому путешествию</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card fade-in delay-1">
+                    <div class="step-icon"><ion-icon name="map-outline"></ion-icon></div>
+                    <h3>1. Выбери маршрут</h3>
+                    <p>Просматривай актуальные акции от компаний или выбирай направление мечты.</p>
+                </div>
+                <div class="step-card fade-in delay-2">
+                    <div class="step-icon"><ion-icon name="people-outline"></ion-icon></div>
+                    <h3>2. Найди компанию</h3>
+                    <p>Переходи во вкладку общения и объединяйся с туристами из других регионов.</p>
+                </div>
+                <div class="step-card fade-in delay-3">
+                    <div class="step-icon"><ion-icon name="airplane-outline"></ion-icon></div>
+                    <h3>3. Отправляйся в тур</h3>
+                    <p>Получи скидку за совместное бронирование или выиграй бесплатный тур.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="promotions" class="promotions-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Горящие акции и розыгрыши</h2>
+                <p>Компании дарят путешествия объединившимся туристам</p>
+            </div>
+            
+            <div class="promo-grid">
+                <!-- Promo Card 1 -->
+                <div class="promo-card group-hover">
+                    <div class="promo-img" style="background-image: url('tour1_lake.png');">
+                        <div class="promo-tag">Розыгрыш</div>
+                    </div>
+                    <div class="promo-content">
+                        <h3>Из Москвы на Ергаки 🏔️</h3>
+                        <p class="promo-desc">Туркомпания ТУРБАС разыгрывает 2 места на июньский сплав. Условие: вы должны быть из разных городов!</p>
+                        <div class="promo-meta">
+                            <span class="meta-item"><ion-icon name="time-outline"></ion-icon> Осталось 3 дня</span>
+                            <span class="meta-item"><ion-icon name="person-add-outline"></ion-icon> 142 участника</span>
+                        </div>
+                        <button class="btn btn-secondary full-width">Принять участие</button>
+                    </div>
+                </div>
+
+                <!-- Promo Card 2 -->
+                <div class="promo-card group-hover">
+                    <div class="promo-img" style="background-image: url('tour2_putorana.png');">
+                        <div class="promo-tag tag-discount">-30% Скидка</div>
+                    </div>
+                    <div class="promo-content">
+                        <h3>Из Питера на Плато Путорана 🚁</h3>
+                        <p class="promo-desc">Собери команду из 3 разных регионов и получите скидку 30% на вертолетную заброску.</p>
+                        <div class="promo-meta">
+                            <span class="meta-item"><ion-icon name="calendar-outline"></ion-icon> Август 2026</span>
+                            <span class="meta-item"><ion-icon name="bonfire-outline"></ion-icon> Мест мало</span>
+                        </div>
+                        <a href="community.html" class="btn btn-primary full-width">Искать команду</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">ТУРБАС <span>ОБМЕН</span></div>
+            <p>Федеральный проект по развитию внутреннего туризма © 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
